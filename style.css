@@ -1,0 +1,27 @@
+body{
+    background-image: url(Imagenes/WOLVERINE\ gif.gif);
+    background-size: cover;
+          background-repeat: no-repeat;
+       background-attachment: fixed;
+}
+div{
+    font-size: 30px;
+    width: 45vw;
+    text-align: center;
+    margin: auto;
+}
+h1{
+    background-color: yellow;
+    width: 13vw;
+    border: 5px solid black;
+    margin: auto;
+    
+}
+p{
+    background-color: dimgray;
+    box-sizing: content-box;
+    border: 5px solid black;
+}
+a{
+    color: slategray;
+}

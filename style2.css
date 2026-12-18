@@ -1,0 +1,21 @@
+body{
+    background-image: url(Imagenes/Wolverin\ \(1\).gif);
+   background-position: center;
+    background-size: cover;
+         background-repeat: no-repeat;
+      background-attachment: fixed;
+}
+fieldset{
+   background-color:rgba(0.1, 0.5,0,0.5)
+}
+label{
+background-color:lightslategrey;
+}
+legend{
+   background-color:yellow;
+}
+h1{
+   box-sizing: content-box;
+   width: 28vw;
+   background-color:white;
+}

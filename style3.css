@@ -1,0 +1,37 @@
+body{
+    background-image: url(Imagenes/fondo\ final.webp);
+         background-size: cover;
+             background-repeat: no-repeat;
+                   background-attachment: fixed;
+}
+fieldset{
+    text-align: center;
+}
+legend{
+    font-size: 30px;
+    color: blue;
+}
+h1{
+    text-align: center;
+    background-color: yellow;
+    border: 5px solid black;
+    width: 35vw;
+    margin: auto;
+}
+.atr{
+    text-align: center;
+    font-size: 30px;
+}
+a{
+    color: slategray;
+}
+b{
+    color: rgb(13, 123, 233);
+    font-size: 25px;
+}
+h2{
+    color: white;
+}
+div{
+    text-align: center;
+}
